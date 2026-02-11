@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HopeHands Foundation</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon"><img src="images/Screenshot 2026-02-11 204711.png"></span>
+      <span class="logo-text">HopeHands Foundation</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="courses.html">Causes</a>
+      <a href="donate.html">Donate</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-btn">
+      <a href="donate.html">  <button>Donate Now</button></a>
+    </div>
+  </header>
+
+
+
+
+ <section class="volunteer-hero">
+    <img
+      src="images/Depth 4, Frame 0.jpg"
+      alt="Volunteer illustration"
+      class="volunteer-hero__image"
+    />
+
+    <div class="volunteer-hero__overlay"></div>
+
+    <div class="volunteer-hero__content">
+      <h1 class="volunteer-hero__title">
+        Be the Change. Become a Volunteer
+      </h1>
+      <p class="volunteer-hero__subtitle">
+        Join hands with us and contribute your time, skills, and compassion to
+        create a better future for communities in need.
+      </p>
+      <button class="btn">Join as a Volunteer</button>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="container">
+    <h2 class="intro-title">Volunteer Program Introduction</h2>
+    <p class="intro-text">
+      At HopeHands Foundation, volunteers are the heart of everything we do.
+      Whether you have time, skills, or simply a kind heart, your contribution
+      can create a lasting impact.
+    </p>
+
+    <img
+      src="images/Depth 5, Frame 2.jpg"
+      alt="Volunteer team"
+      class="volunteer-image"
+    />
+  </section>
+
+<h2>Ways You Can Help</h2>
+
+  <div class="help-container">
+    <div class="card equipment">Equipment</div>
+    <div class="card medical">Medical Assistance</div>
+    <div class="card food">Food Distribution</div>
+    <div class="card event">Event Coordination</div>
+    <div class="card online">Online / Remote Volunteering</div>
+  </div>
+
+  <div class="form-container">
+    <h3>Join Our Volunteer Community</h3>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email Address">
+    <input type="tel" id="address" placeholder="Phone Number">
+
+    <select>
+      <option>Area of Interest</option>
+      <option>Medical Assistance</option>
+      <option>Food Distribution</option>
+      <option>Event Coordination</option>
+      <option>Online Volunteering</option>
+    </select>
+
+    <select>
+      <option>Availability</option>
+      <option>Weekdays</option>
+      <option>Weekends</option>
+      <option>Anytime</option>
+    </select>
+
+     <button type="submit" class="btn" id="joinBtn">Become a Volunteer</button>
+      
+
+    <div class="note">
+      We respect your time and privacy. Our team will contact you soon.
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <img src="images/Screenshot 2026-02-11 181408.png">
+    </div>
+
+    <p class="footer-text">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </footer>
+
+  <script>
+    const nameInput = document.getElementById("name");
+const emailInput = document.getElementById("email");
+const addressInput = document.getElementById("address");
+
+
+nameInput.addEventListener("focus", function () {
+  if (nameInput.value === "") {
+    nameInput.value = "Brindha";
+  }
+});
+
+
+emailInput.addEventListener("focus", function () {
+  if (emailInput.value === "") {
+    emailInput.value = "brindha@gmail.com";
+  }
+});
+
+
+addressInput.addEventListener("focus", function () {
+  if (addressInput.value === "") {
+    addressInput.value = "9876543210";
+  }
+});
+
+const button = document.getElementById("joinBtn");
+
+button.addEventListener("click", function() {
+  button.innerText = "You are added to our team ";
+});
+
+  </script>
+</body>
+</html>

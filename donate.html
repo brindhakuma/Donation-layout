@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HopeHands Foundation</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .amount-btn {
+  padding: 10px 15px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.amount-btn.active {
+  background-color: #007BFF;
+  color: white;
+  border-color: #007BFF;
+}
+.eight{
+  padding-left: 250px;
+}
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon"><img src="images/Screenshot 2026-02-11 204711.png"></span>
+      <span class="logo-text">HopeHands Foundation</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="courses.html">Causes</a>
+      <a href="donate.html">Donate</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-btn">
+      <a href="donate.html">  <button>Donate Now</button></a>
+    </div>
+  </header>
+
+<div class="eight">
+<section class="donate-section">
+    <h1>Make a Difference Today</h1>
+    <p class="donate-intro">
+      Your generous donation will help us continue our mission to support communities
+      in need. Choose an amount below or enter a custom amount to make a secure donation.
+    </p>
+
+    <!-- Donor Info -->
+    <h3>Donor Information</h3>
+    <form class="donate-form">
+
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email"  id="email" placeholder="Email" required>
+      <input type="text" id="address" placeholder="Address">
+
+      <!-- Donation Amount -->
+      <h3 class="amount-title">Select Donation Amount</h3>
+
+      <div class="amount-buttons">
+  <button type="button" class="amount-btn">₹500</button>
+  <button type="button" class="amount-btn">₹1000</button>
+  <button type="button" class="amount-btn">₹2000</button>
+  <button type="button" class="amount-btn">Custom</button>
+</div>
+      
+      
+     
+      <select>
+        <option selected disabled>Select a Cause</option>
+        <option>Healthcare</option>
+        <option>Education</option>
+        <option>Poverty Relief</option>
+        <option>Environment</option>
+      </select>
+
+    </div>
+
+
+        <div class="make">
+      <button type="button" class="donate-btn" onclick="goToNextPage()">
+  Donate Securely
+</button>
+
+      <p class="secure-text">
+        Your donation is safe with us. We use secure payment processing.
+      </p>
+        </div>
+
+    </form>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Our Programs</a>
+      <a href="#">Volunteer</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <img src="images/Screenshot 2026-02-11 181408.png">
+    </div>
+
+    <p class="footer-text">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </footer>
+
+
+  <script>
+const nameInput = document.getElementById("name");
+const emailInput = document.getElementById("email");
+const addressInput = document.getElementById("address");
+
+
+nameInput.addEventListener("focus", function () {
+  if (nameInput.value === "") {
+    nameInput.value = "Brindha";
+  }
+});
+
+
+emailInput.addEventListener("focus", function () {
+  if (emailInput.value === "") {
+    emailInput.value = "brindha@gmail.com";
+  }
+});
+
+
+addressInput.addEventListener("focus", function () {
+  if (addressInput.value === "") {
+    addressInput.value = "Chennai";
+  }
+});
+
+const amountButtons = document.querySelectorAll(".amount-btn");
+
+amountButtons.forEach(button => {
+  button.addEventListener("click", function () {
+
+    // Remove active from all buttons
+    amountButtons.forEach(btn => btn.classList.remove("active"));
+
+    // Add active to clicked button
+    this.classList.add("active");
+
+  });
+});
+
+function goToNextPage() {
+  window.location.href = "denoteone.html";
+}
+
+
+</script>
+
+
+</script>
+
+</body>
+</html>
